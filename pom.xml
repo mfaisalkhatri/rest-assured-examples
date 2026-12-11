@@ -24,7 +24,7 @@
         <org-json.verion>20260814</org-json.verion>
         <jsonassert.version>1.5.3</jsonassert.version>
         <allure.version>3.1.1</allure.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
         <jackson-dataformat-csv.version>2.23.0</jackson-dataformat-csv.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
         <apache.poi.common.version>6.0.0</apache.poi.common.version>
