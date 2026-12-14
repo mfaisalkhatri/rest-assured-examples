@@ -23,12 +23,12 @@
         <json-simple.version>1.1.1</json-simple.version>
         <org-json.verion>20260814</org-json.verion>
         <jsonassert.version>1.5.3</jsonassert.version>
-        <allure.version>3.1.1</allure.version>
+        <allure.version>3.2.0</allure.version>
         <awaitility.version>4.4.0</awaitility.version>
         <jackson-dataformat-csv.version>2.23.0</jackson-dataformat-csv.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
-        <apache.poi.common.version>6.0.0</apache.poi.common.version>
-        <apache.poi.ooxml.version>6.0.0</apache.poi.ooxml.version>
+        <apache.poi.common.version>6.0.1</apache.poi.common.version>
+        <apache.poi.ooxml.version>6.0.1</apache.poi.ooxml.version>
         <aspectj.version>1.9.27</aspectj.version>
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-surefire-plugin.version>3.5.6</maven-surefire-plugin.version>
